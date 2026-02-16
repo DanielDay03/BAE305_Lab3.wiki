@@ -1,6 +1,6 @@
 # For Good Measure: Basic Circuits
 Group Members: Daniel Day and Grace Benton <br>
-<mark>Date Submitted: </mark>
+February 16, 2026
 ## Introduction:
    The point of this laboratory exercise was to test our ability and get hands on experience with circuit analysis. There are three main ways to simplify circuits Thevenin, Norton, and Superposition Theorem. Once the circuits had been simplified we were able to analyze them using, Kirchhoff's
 voltage law (KVL), Kirchhoff's current law (KCL), and Ohm’s law. In this lab we were also able to practice soldering on the circuit we built before taking measurements. We took additional measurements on a circuit built on a bread board.
@@ -18,9 +18,15 @@ voltage law (KVL), Kirchhoff's current law (KCL), and Ohm’s law. In this lab w
 3. We interrupted the circuit at each resistor, and completed the circuit with the DMM, in order to measure the current flowing through them. These values are recorded in Table 2.1.
 
 ### Part 2.2-Parallel Circuit-KVL
-
+1. Now we changed to DMM settings to measure voltage across the resistors in the same circuit as in Part 2.1.
+2. After measuring the voltage drops we recorded them in table 2.2
+3. We also calculated, and recorded in Table 2.2, the voltage drops using Ohm's law for the known resistance and found currents which are in Table 2.1
 ### Part 2.3-Parallel Circuit-Thevenin and Norton
-
+1. Before using the Thevenin Theorem we remove R5 from the Circuit built in Part 2.1. It is worth noting, that the current I3 that was being split between R4 and R5 is now going through only R4
+2. We measured the voltage across R4 which is the voltage that would be applied to the "Load" and also is Vth. These values are recorded in Table 2.3
+3. Using the DMM in DC current mode, we short circuit R4 to measure the current at the load terminals. This measures In, which we recorded in <br> Table 2.3.
+4. Next, we removed the power supply and replaced it with a single wire connecting R1 to R3 and R4.
+5. We then measured (Rth/Rn) for the whole circuit, by measuring the current through the circuit from R1 to the wire connecting to R3 and R4.
 ## Results:
 <caption> Table 1.1 </caption>
 
@@ -60,7 +66,30 @@ i2,3 | 0.17
 i2 | 0.02
 i5,iL | 1.64
 
+<caption> Table 2.2 </caption>
+
+Voltage (V) | measured | calculated
+-- | -- | --
+V1 | 8.51 | 8.507
+V2 | 3.519 | 3.706
+V3 | 3.519 | 4.4
+V4 | 3.519 | 3.608
+
+
+
+
+<caption> Table 2.3 </caption>
+
+Variable | Measured | Calculated
+-- | -- | --
+Vth(V) | 9.74 | 9.701203
+Inorton (mA) | 2.54 | 2.553191
+Rth/Rnorton (kohms) | 24.78 | 24.53457
+
+
+
+
 
 ## Discussion:
-
+<mark>Something to discuss would be table 2.2 and how the values of measured and calculated do not align for V3. I think it is because i2 in table 2.1 was measured a little bit high.</mark>
 ## Conclusion:
