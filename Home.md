@@ -6,11 +6,17 @@ February 16, 2026
 voltage law (KVL), Kirchhoff's current law (KCL), and Ohm’s law. In this lab we were also able to practice soldering on the circuit we built before taking measurements. We took additional measurements on a circuit built on a bread board.
 ## Methods:
 ### Part 1-Series Circuit
-1. To verify that all our resistors were within their tolerance we measured the resistance of each with the DMM and recorded them in table 1.1.
-2. We then built and soldered our circuit on the board, with resistors of the following values R1=1K, R2=2.2K, R3=5.1K. <mark>Insert an image here if we have one.</mark>
-3. With the Voltage supply set to 10V we connected it to the circuit at the end of R1 and R3.
-4. We then measured the voltage drop across each resistor and recorded those values in Table 1.2.
-5. The next step was to interrupt the circuit and insert our DMM to measure the current through the circuit.
+1. To verify that all resistors were within their tolerance, we measured the resistance of each with the DMM and recorded them in Table 1.1.
+2. Following the series circuit schematic shown in Figure 1 below, we built the circuit on the protoboard with resistors of the following values: R1=1K, R2=2.2K, R3=5.1K, shown in Figure 2.
+![Figure 1: Part 1 Schematic](https://raw.githubusercontent.com/DanielDay03/BAE305_Lab3/main/IMG_.jpeg)
+![Figure 2: Part 1 Circuit Setup](https://raw.githubusercontent.com/DanielDay03/BAE305_Lab3/main/IMG_.jpeg)
+3. Before we started to solder, first we put on safety glasses, then we cleaned off the soldering iron using the brass sponge and heated the iron to 553 degrees.
+4. To solder the circuit on the board, we first held the iron to the joint of the wire and the board, then touched the solder to the joint until enough solder melted to form the joint. The final circuit is shown in Figure 3. 
+![Figure 3: Part 1 Soldered Circuit](https://raw.githubusercontent.com/DanielDay03/BAE305_Lab3/main/IMG_.jpeg)
+5. After all the Soldering was completed, we turned off the iron and removed the safety glasses. 
+6. With the Voltage supply set to 10V, we connected it to the circuit at the end of R1 and R3.
+7. We then measured the voltage drop across each resistor and recorded those values in Table 1.2, shown in Figure 4.
+![Figure 4: Measuring Voltage Drop](https://raw.githubusercontent.com/DanielDay03/BAE305_Lab3/main/IMG_.jpeg)
 
 ### Part 2.1-Parallel Circuit-KCL
 1. With the voltage source set to 12 volts we connected it to the bread board circuit we built using the following resistors, R1 = 4.7 kΩ R2 = 6.8 kΩ R3 = 15 kΩ R4 = 220 kΩ R5=RL = 2.2 kΩ. We had already confirmed that these resistors were within tolerance and recorded their values in Table 1.1.
