@@ -19,11 +19,12 @@ voltage law (KVL), Kirchhoff's current law (KCL), and Ohm’s law. In this lab w
 ![Figure 4: Measuring Voltage Drop](https://raw.githubusercontent.com/DanielDay03/BAE305_Lab3/main/IMG_.jpeg)
 
 ### Part 2.1-Parallel Circuit-KCL
-1. Before building the part 2.1 circuit, we confirmed that the following resistors, R1 = 4.7 kΩ R2 = 6.8 kΩ R3 = 15 kΩ R4 = 220 kΩ R5=RL = 2.2 kΩ, were within tolerance and recorded their values in Table 1.1. Along with connecting the DMM to the DC Power supply to confirm it was within 0.1V of 12.0V.
-2. Following the schematic shown in Figure 5 below, we built the circuit on the prototyping breadboard and connected the voltage source to the breadboard.
+1. Before building the part 2.1 circuit, we confirmed that the following resistors, R1 = 4.7 kΩ R2 = 6.8 kΩ R3 = 15 kΩ R4 = 220 kΩ R5=RL = 2.2 kΩ, were within tolerance and recorded their values in Table 1.1. 
+2. To confirm the output voltage from the power supply, we connected the DMM's leads to the DC Power Supply's leads to confirm the voltage was within 0.1V of 12.0V.
+3. Following the schematic shown in Figure 5 below, we built the circuit on the prototyping breadboard and connected the voltage source to the breadboard.
 ![Figure 5: Part 2.1 Schematic](https://raw.githubusercontent.com/DanielDay03/BAE305_Lab3/main/IMG_.jpeg)
-3. Using the DMM we verified that the DC power supply was within 0.1 volts of the 10 volts stated on the power supply screen.<mark> Grace would you just verify this? I am not sure this is how we tested the power supply's voltage. </mark>
-4. We interrupted the circuit at each resistor, and completed the circuit with the DMM, in order to measure the current flowing through them. These values are recorded in Table 2.1.
+4. Using the DMM we verified that the DC power supply was within 0.1 volts of the 10 volts stated on the power supply screen.<mark> Grace would you just verify this? I am not sure this is how we tested the power supply's voltage. </mark>
+5. We interrupted the circuit at each resistor, and completed the circuit with the DMM, in order to measure the current flowing through them. These values are recorded in Table 2.1.
 
 ### Part 2.2-Parallel Circuit-KVL
 1. Now we changed to DMM settings to measure voltage across the resistors in the same circuit as in Part 2.1.
