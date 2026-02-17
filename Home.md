@@ -7,9 +7,10 @@ voltage law (KVL), Kirchhoff's current law (KCL), and Ohm’s law. In this lab w
 ## Methods:
 ### Part 1-Series Circuit
 1. To verify that all resistors were within their tolerance, we measured the resistance of each with the DMM and recorded them in Table 1.1.
-2. Following the series circuit schematic shown in Figure 1 below, we built the circuit on the protoboard with resistors of the following values: R1=1K, R2=2.2K, R3=5.1K, shown in Figure 2.
-![Figure 1: Part 1 Schematic](https://raw.githubusercontent.com/DanielDay03/BAE305_Lab3/main/IMG_.jpeg)
-![Figure 2: Part 1 Circuit Setup](https://raw.githubusercontent.com/DanielDay03/BAE305_Lab3/main/IMG_.jpeg)
+2. Following the series circuit schematic shown in Figure 1 below, we built the circuit on the protoboard with resistors of the following values: R1=1K, R2=2.2K, R3=5.1K, shown in Figure 2.<br>
+![Figure1_Lab3_BAE305](https://github.com/user-attachments/assets/b331b831-1cec-4981-ab33-9a51348284a7)
+<br>Figure 1: Series Circuit <br>
+
 3. Before we started to solder, first we put on safety glasses, then we cleaned off the soldering iron using the brass sponge and heated the iron to 553 degrees.
 4. To solder the circuit on the board, we first held the iron to the joint of the wire and the board, then touched the solder to the joint until enough solder melted to form the joint. The final circuit is shown in Figure 3. 
 ![Figure 3: Part 1 Soldered Circuit](https://raw.githubusercontent.com/DanielDay03/BAE305_Lab3/main/IMG_.jpeg)
