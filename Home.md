@@ -52,9 +52,8 @@ February 16, 2026
 
 ## Results:
 
-In Part 1, the resistance of each component was first measured using the DMM to confirm that all resistors were within their stated tolerance. These measured values are shown in Table 1.1. All resistors were confirmed to be within acceptable tolerance limits prior to circuit construction.
+In Part 1, the resistance of each component was first measured using the DMM to confirm that all resistors were within their stated tolerance. These measured values are shown in Table 1.1. All resistors were confirmed to be within acceptable tolerance limits prior to circuit construction. After constructing and soldering the series circuit, the DC power supply was set to 10 V and connected across the circuit. Voltage drops across R1, R2, and R3 were measured using the DMM in voltage mode and are shown in Table 1.2. The total circuit current was then measured by placing the DMM in series with the circuit, and the measured and calculated values are compared in Table 1.3. The measured current closely matched the calculated value using Ohm’s Law.
 
-After constructing and soldering the series circuit, the DC power supply was set to 10 V and connected across the circuit. Voltage drops across R1, R2, and R3 were measured using the DMM in voltage mode and are shown in Table 1.2. The total circuit current was then measured by placing the DMM in series with the circuit, and the measured and calculated values are compared in Table 1.3. The measured current closely matched the calculated value using Ohm’s Law.
 <caption> Table 1.1 </caption>
 
 Resistor (k&ohm;) | Measured (k&ohm;)| Tolerance | In Tolerance (Yes/No)
