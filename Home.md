@@ -33,7 +33,7 @@ February 16, 2026
 4. Before measuring the current through all the resistors, we changed our red DMM lead from the voltage to the mA port, moved the dial to have the DMM read mA, and changed the DMM to read DC. To measure the current through R1 we connected the Red DMM lead to the Red Power supply lead and the Black DMM lead to the start of R1. This interrupted the circuit at R1 and completed the circuit with the DMM to measure the current through R1. 
 5. To measure across R2 and R3, we interrupted the circuit between R2 and R3 by connecting the red DMM lead to the output of R2 and connecting the black lead to the input of R3, inserting the DMM in series with R2 and R3, as shown in Figure 6 below. To measure the current across R4, we connected the red lead to the output of R4 and the black lead to the ground node.
 ![Figure6_Lab3_BAE305](https://github.com/user-attachments/assets/ca502a7b-cd57-4330-bd11-cd0b51a979a9)
-<br>Figure 6: Image of the DMM in series with R2 and R3.<br><br><br>
+<br>Figure 6: Image of the DMM in series with R2 and R3.<br><br>
 6. To measure the current across R5, we did not move the black lead but connected the red lead to the output of R5. All the measured current values are recorded in Table 2.1.
 
 ### Part 2.2-Parallel Circuit-KVL
@@ -47,7 +47,8 @@ February 16, 2026
 3. To measure the Inorton current, step 4 from part 2.1 was repeated to switch the DMM settings to measure current, and connected directly across the R4, effectively short-circuiting R4. The measured current was recorded as Inorton in <br> Table 2.3.
 4. Next, we removed the power supply and replaced it with a single wire connecting R1 to R3 and R4, removing all independent sources.
 5. To determine the Thevenin/Norton equivalent resistance (Rth/Rn), by measuring the current through the circuit from R1 to the wire connecting to R3 and R4, as shown in Figure 7. The measured resistance represents the equivalent resistance seen by the load; this value was recorded in Table 2.3.
-!Add Figure 7 here!
+![Figure7_Lab3_BAE305](https://github.com/user-attachments/assets/b09bf4dc-aa25-412b-ac01-c8e10ab23879)
+<br>Figure 7: Parallel Circuit with R5 removed.<br><br>
 6. The measured values of Vth, Inorton, and Rth were then compared with theoretical values calculated using circuit analysis techniques.
 
 ## Results:
