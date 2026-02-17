@@ -29,8 +29,8 @@ voltage law (KVL), Kirchhoff's current law (KCL), and Ohm’s law. In this lab w
 6. To measure the current across R5, we did not move the black lead but connected the red lead to the output of R5. All the measured current values are recorded in Table 2.1.
 
 ### Part 2.2-Parallel Circuit-KVL
-1. Now we changed to DMM settings to measure voltage across the resistors in the same circuit as in Part 2.1.
-2. After measuring the voltage drops we recorded them in table 2.2
+1. Before measuring the voltage drops, we moved the red lead back to the voltage port and changed the DMM settings to measure voltage.
+2. To measure the voltage drop across the resistors, we completed the same steps as part 1 and repeated them for each resistor and recorded the values in Table 2.2
 3. We also calculated, and recorded in Table 2.2, the voltage drops using Ohm's law for the known resistance and found currents which are in Table 2.1
 ### Part 2.3-Parallel Circuit-Thevenin and Norton
 1. Before using the Thevenin Theorem we remove R5 from the Circuit built in Part 2.1. It is worth noting, that the current I3 that was being split between R4 and R5 is now going through only R4
