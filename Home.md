@@ -23,11 +23,10 @@ voltage law (KVL), Kirchhoff's current law (KCL), and Ohm’s law. In this lab w
 2. To confirm the output voltage from the power supply, we connected the DMM's leads to the DC Power Supply's leads to confirm the voltage was within 0.1V of 12.0V.
 3. Following the schematic shown in Figure 5 below, we built the circuit on the prototyping breadboard and connected the voltage source to the breadboard.
 ![Figure 5: Part 2.1 Schematic](https://raw.githubusercontent.com/DanielDay03/BAE305_Lab3/main/IMG_.jpeg)
-4. Before measuring the current through all the resistors, we changed our red DMM lead from the voltage to the mA port, moved the dial to have the DMM read mA, and changed the DMM to read DC.    
-5. To measure the current through R1 we connected the Red DMM lead to the start of R1 and the Black DMM lead to the Red Power supply lead. This interrupted the circuit at R1, and completed the circuit with the DMM, in order to measure the current flowing through R1.
-6. To measure across R2 and R3, we broke the connection at the top of R2 by connecting the red DMM lead to the top node and connecting the black lead inserting the DMM in series Red lead to top node.
-
-Black lead to top of R2. These values are recorded in Table 2.1.
+4. Before measuring the current through all the resistors, we changed our red DMM lead from the voltage to the mA port, moved the dial to have the DMM read mA, and changed the DMM to read DC. To measure the current through R1 we connected the Red DMM lead to the Red Power supply lead and the Black DMM lead to the start of R1. This interrupted the circuit at R1, and completed the circuit with the DMM, in order to measure the current through R1. 
+5. To measure across R2 and R3, we interrupted the circuit between R2 and R3 by connecting the red DMM lead to the output of R2 and connected the black lead to the input of R3, inserting the DMM in series with R2 and R3, as shown in Figure 6 below. To measure the current across R4, we connected the red lead to the output of R4 and the black lead to the ground node.
+![Figure 6: Part Measuring Current](https://raw.githubusercontent.com/DanielDay03/BAE305_Lab3/main/IMG_.jpeg) 
+6. To measure the current across R5, we did not move the black lead but connected the red lead to the output of R5. All the measured current values are recorded in Table 2.1.
 
 ### Part 2.2-Parallel Circuit-KVL
 1. Now we changed to DMM settings to measure voltage across the resistors in the same circuit as in Part 2.1.
