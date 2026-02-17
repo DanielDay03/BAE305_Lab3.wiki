@@ -39,7 +39,8 @@ voltage law (KVL), Kirchhoff's current law (KCL), and Ohm’s law. In this lab w
 ### Part 2.2-Parallel Circuit-KVL
 1. Before measuring the voltage drops, we moved the red lead back to the voltage port and changed the DMM settings to measure voltage.
 2. To measure the voltage drop across the resistors, we completed the same steps as part 1 and repeated them for each resistor and recorded the values in Table 2.2
-3. We also calculated, and recorded in Table 2.2, the voltage drops using Ohm's law for the known resistance and found currents which are in Table 2.1
+3. To calculate the voltage drop across each resistor, we first found the equivalent resistance of the parallel resistors by using the following equation 1 / Rparallel = (1/R23) + (1/R4) + (1/R5). Then calculated the total resistance of the circuit using the equation Rtotal = R1 + Rparallel to be used in Ohm's law to calculate Itotal = V / Rtotal. Using the calculated Rtotal, Rparallel, Itotal, given induvial resistance, and found currents, in Table 2.1, we calulated the voltage drop for each induvial resistor and record the values in Table 2.2.
+
 ### Part 2.3-Parallel Circuit-Thevenin and Norton
 1. Before using the Thevenin Theorem we remove R5 from the Circuit built in Part 2.1. It is worth noting, that the current I3 that was being split between R4 and R5 is now going through only R4
 2. We measured the voltage across R4 which is the voltage that would be applied to the "Load" and also is Vth. These values are recorded in Table 2.3
