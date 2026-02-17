@@ -23,7 +23,7 @@ voltage law (KVL), Kirchhoff's current law (KCL), and Ohm’s law. In this lab w
 2. To confirm the output voltage from the power supply, we connected the DMM's leads to the DC Power Supply's leads to confirm the voltage was within 0.1V of 12.0V.
 3. Following the schematic shown in Figure 5 below, we built the circuit on the prototyping breadboard and connected the voltage source to the breadboard.
 ![Figure 5: Part 2.1 Schematic](https://raw.githubusercontent.com/DanielDay03/BAE305_Lab3/main/IMG_.jpeg)
-4. Using the DMM we verified that the DC power supply was within 0.1 volts of the 10 volts stated on the power supply screen.<mark> Grace would you just verify this? I am not sure this is how we tested the power supply's voltage. </mark>
+4. Before measuring the current through all the resistors, we changed our red DMM lead from the voltage to the mA port, moved the dial to have the DMM read mA, and changed the DMM to read DC.  
 5. We interrupted the circuit at each resistor, and completed the circuit with the DMM, in order to measure the current flowing through them. These values are recorded in Table 2.1.
 
 ### Part 2.2-Parallel Circuit-KVL
