@@ -42,7 +42,7 @@ voltage law (KVL), Kirchhoff's current law (KCL), and Ohm’s law. In this lab w
 3. To calculate the voltage drop across each resistor, we first found the equivalent resistance of the parallel resistors by using the following equation 1/Rparallel = (1/R23) + (1/R4) + (1/R5). Then calculated the total resistance of the circuit using the equation Rtotal = R1 + Rparallel to be used in Ohm's law to calculate Itotal = V/Rtotal. Using the calculated Rtotal, Rparallel, Itotal, given induvial resistance, and found currents, in Table 2.1, we calulated the voltage drop for each induvial resistor and record the values in Table 2.2.
 
 ### Part 2.3-Parallel Circuit-Thevenin and Norton
-1. Before using the Thevenin Theorem we remove R5 from the Circuit built in Part 2.1. It is worth noting, that the current I3 that was being split between R4 and R5 is now going through only R4
+1. Before using the Thevenin Theorem we remove R5 from the Circuit built in Part 2.1. It is worth noting, that the current I3 that was being split between R4 and R5 is now going through only R4.
 2. We measured the voltage across R4 which is the voltage that would be applied to the "Load" and also is Vth. These values are recorded in Table 2.3
 3. Using the DMM in DC current mode, we short circuit R4 to measure the current at the load terminals. This measures In, which we recorded in <br> Table 2.3.
 4. Next, we removed the power supply and replaced it with a single wire connecting R1 to R3 and R4.
